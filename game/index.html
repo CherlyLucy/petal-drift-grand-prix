@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Petal Drift Grand Prix — a lantern-festival kart racer</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="800" aria-label="Petal Drift Grand Prix kart racing game"></canvas>
+  <section id="title-card">
+    <p class="eyebrow">LANTERN FESTIVAL · 3 LAPS · 8 KARTS</p>
+    <h1>Petal Drift<br>Grand Prix</h1>
+    <p class="tagline">Drift the blossom bends, grab a lantern item, and steal the finish under the fireworks.</p>
+    <button id="start-button" type="button">Start race</button>
+    <p class="controls">Drive <b>W A S D</b> or arrows · Drift <b>Shift</b> · Item <b>Space</b> · Pause <b>P</b></p>
+  </section>
+  <section id="results-card" hidden>
+    <p class="eyebrow">FESTIVAL RESULTS</p>
+    <h2 id="results-title">Finish!</h2>
+    <ol id="results-list"></ol>
+    <button id="again-button" type="button">Race again</button>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
